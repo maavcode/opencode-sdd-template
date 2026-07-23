@@ -1,6 +1,6 @@
 # opencode-sdd-template
 
-Template to bootstrap projects with Spec-Driven Development and AI agents on OpenCode. Includes multi-agent system, constitution docs, spec templates, and scaffolding script.
+Template to bootstrap projects with Spec-Driven Development and AI agents on OpenCode.
 
 ## What is it?
 
