@@ -1,4 +1,4 @@
-# opencode-sdd-template
+# Spec-Driven Development - OpenCode
 
 Template to bootstrap projects with Spec-Driven Development and AI agents on OpenCode.
 
@@ -55,24 +55,36 @@ SDD (**Spec-Driven Development**) is a workflow where **you design first, then a
 
 ## Quick start
 
+### macOS / Linux / WSL / Git Bash
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/maavcode/opencode-sdd-template/main/scaffold.sh | bash
 ```
 
-The script will ask you:
-1. Where to create the project
-2. Template language (English or Spanish)
-3. Project name and description
+### Windows (CMD or PowerShell)
 
-After that, just open OpenCode in that directory and run `/sdd:init` to finish configuring it.
+On Windows, `bash` is not available natively. Use one of these:
 
-You can also clone the repo and run the script locally:
+**Option A — Git Bash** (recommended, included with [Git for Windows](https://git-scm.com/downloads/win)):
+```bash
+curl -fsSL https://raw.githubusercontent.com/maavcode/opencode-sdd-template/main/scaffold.sh | bash
+```
 
+**Option B — Clone the repo**, then run `scaffold.sh` from Git Bash:
 ```bash
 git clone https://github.com/maavcode/opencode-sdd-template.git
 cd opencode-sdd-template
 ./scaffold.sh
 ```
+
+### What the script does
+
+It will ask you:
+1. Where to create the project
+2. Template language (English or Spanish)
+3. Project name and description
+
+After that, just open OpenCode in that directory and run `/sdd:init` to finish configuring it.
 
 ## Languages
 
