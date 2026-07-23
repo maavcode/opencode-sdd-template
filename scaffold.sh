@@ -101,11 +101,7 @@ fi
 echo ""
 echo -e "${BLUE}Copying template...${NC}"
 
-rsync -a \
-  --exclude='.opencode/node_modules' \
-  --exclude='.opencode/package.json' \
-  --exclude='.opencode/package-lock.json' \
-  "$TEMPLATE_DIR"/ "$TARGET_DIR"/
+cp -r "$TEMPLATE_DIR"/. "$TARGET_DIR"/
 
 # ─── Step 5: Replace placeholders ────────────────────────────────────────────
 echo -e "${BLUE}Replacing placeholders...${NC}"
